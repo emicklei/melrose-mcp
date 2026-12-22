@@ -30,7 +30,7 @@ func main() {
 		os.Exit(1)
 	}
 
-	ioServer := mcp.NewServer(&mcp.Implementation{Name: "melrose", Version: "v0.56.0"}, nil)
+	ioServer := mcp.NewServer(&mcp.Implementation{Name: "melrose", Version: "v0.4.0"}, nil)
 	playServer := mcpserver.NewMCPServer(ctx)
 
 	// Add resource for context
